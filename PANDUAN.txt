@@ -1,0 +1,33 @@
+PANDUAN GHOSTECKSOFT (MULTI SESI) DI WISPBYTE
+
+A. PASANG
+1. Hapus dulu file bot lama di server: Server.js, index.html, folder auth, session-store.json.
+2. Di HP: WhatsApp > Perangkat tertaut > keluarkan perangkat bot lama.
+3. Upload zip ini, lalu ekstrak. File .env tersembunyi, pastikan ikut ada.
+4. Startup file: server.js. Pakai Node 22 (minimal 20.19). Jalankan.
+5. Buka alamat web server kamu (sesuai port dari Wispbyte).
+
+B. FILE .env
+ADMIN_PIN   = PIN tab Admin dan verifikasi sesi Mode Admin. Hanya untuk kamu.
+Sudah diisi. Buka file .env untuk melihatnya.
+
+C. CARA PAKAI (kamu dan teman sama)
+1. Buka web > Tambah Sesi Baru > isi nama (maksimal 2 sesi per perangkat).
+2. Tautkan nomor WhatsApp sendiri (kode pairing atau QR).
+3. Ketik perintah dari nomor itu sendiri, di chat mana saja:
+   .hai    salam dan daftar perintah
+   .rvo    balas media sekali lihat dengan .rvo
+   .pesan  lihat pesan yang dihapus di chat itu (jam:menit)
+Perintah dari orang lain diabaikan.
+Balasan bot muncul di chat tempat kamu mengetik, jadi lawan chat bisa melihatnya.
+Untuk privasi, gunakan dengan sepengetahuan mereka.
+
+D. CATATAN
+- Folder data/ menyimpan login semua sesi. Jangan dihapus atau dibagikan.
+- Riwayat pesan terhapus disimpan di memori, hilang jika server restart.
+- Tiap perangkat maksimal 2 sesi. Tarik layar ke bawah atau tekan tombol muat ulang untuk refresh.
+- Bot tidak resmi punya risiko nomor diblokir WhatsApp.
+- Jika alamat web masih http (bukan https), PIN dan kode terkirim tanpa enkripsi.
+
+Media di memori dihapus otomatis: 3 hari, atau 12 jam setelah dipakai bot. Sesi tidak dihapus.
+Musik bisa dipilih di tab Pengaturan.
